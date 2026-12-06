@@ -1,6 +1,5 @@
-__pycache__/
-*.pyc
-.DS_Store
 node_modules/
-.vscode/
-.idea/
+*.zip
+*.wav
+.DS_Store
+__pycache__/

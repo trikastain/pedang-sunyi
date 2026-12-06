@@ -1,7 +1,8 @@
 :root {
-  --ink: #0a0d12;
+  --ink: #f0e6cf;
   --gold: #d8b46a;
-  --paper: #e9e2d2;
+  --gold-soft: rgba(216, 180, 106, 0.45);
+  --line: rgba(216, 180, 106, 0.28);
 }
 
 * { box-sizing: border-box; }
@@ -9,32 +10,238 @@
 html, body {
   margin: 0;
   height: 100%;
-  background: radial-gradient(circle at 50% 20%, #16202b 0%, #07090d 70%);
-  color: var(--paper);
+  background: #05070a;
+  color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
   overflow: hidden;
 }
 
+body {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(40, 52, 66, 0.55), transparent 60%),
+    radial-gradient(100% 80% at 50% 100%, rgba(70, 40, 30, 0.35), transparent 60%),
+    #05070a;
+}
+
 #wrap {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 12px;
-}
-
-canvas {
-  display: block;
-  width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: calc(100vh - 44px);
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
   aspect-ratio: 16 / 9;
-  background: #05070a;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(216, 180, 106, 0.18);
-  image-rendering: auto;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(216, 180, 106, 0.12);
+  background: #000;
 }
 
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
 
+#ui { position: absolute; inset: 0; }
+
+/* ------------------------------------------------------------------ menu */
+#screen {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(120% 100% at 50% 40%, rgba(6, 10, 16, 0.35), rgba(3, 5, 9, 0.82));
+  backdrop-filter: blur(3px);
+  overflow: auto;
+}
+
+#screen.show { display: grid; }
+
+.panel {
+  width: min(560px, 100%);
+  padding: 30px 34px 26px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(16, 22, 30, 0.94), rgba(8, 11, 16, 0.94));
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.panel::before {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 2px;
+  margin: 0 auto 18px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.panel.small { width: min(440px, 100%); }
+
+.kicker {
+  font-size: 11px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.panel h1 {
+  margin: 0 0 8px;
+  font-size: clamp(34px, 6vw, 54px);
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  color: #f6eedd;
+  text-shadow: 0 0 26px rgba(216, 180, 106, 0.25);
+}
+
+.panel h1 span { color: var(--gold); }
+
+.panel h2 {
+  margin: 0 0 14px;
+  font-size: clamp(24px, 3.6vw, 34px);
+  font-weight: 600;
+  color: #f2e8d2;
+}
+
+.tag {
+  margin: 0 0 20px;
+  color: rgba(233, 226, 210, 0.72);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.meta {
+  margin: 14px 0 18px;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: rgba(233, 226, 210, 0.62);
+}
+
+.meta b { color: var(--gold); font-size: 16px; letter-spacing: 0.06em; }
+
+.btn {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px 18px;
+  font: 600 15px Georgia, serif;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(216, 180, 106, 0.32);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.12s ease, border-color 0.15s ease;
+}
+
+.btn:hover { background: rgba(216, 180, 106, 0.14); border-color: rgba(216, 180, 106, 0.65); }
+.btn:active { transform: translateY(1px); }
+.btn.primary {
+  color: #161008;
+  background: linear-gradient(180deg, #e6c584, #c9a25c);
+  border-color: rgba(255, 235, 190, 0.65);
+}
+.btn.primary:hover { background: linear-gradient(180deg, #f2d296, #d6b068); }
+
+.keys {
+  margin-top: 16px;
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: rgba(233, 226, 210, 0.5);
+}
+
+.credits {
+  margin-top: 14px;
+  font-size: 10.5px;
+  line-height: 1.6;
+  color: rgba(233, 226, 210, 0.32);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 18px;
+  margin: 6px 0 20px;
+  text-align: left;
+}
+
+.stats div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.stats span {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(233, 226, 210, 0.58);
+}
+
+.stats b { font-size: 16px; color: #f0e6cf; }
+
+.settings {
+  margin: 18px 0 6px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.025);
+  text-align: left;
+  font-size: 12.5px;
+}
+
+.settings label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px 0;
+  color: rgba(233, 226, 210, 0.78);
+}
+
+.settings .check { justify-content: flex-start; gap: 10px; }
+
+input[type="range"] { width: 150px; accent-color: var(--gold); }
+input[type="checkbox"] { accent-color: var(--gold); }
+
+/* ------------------------------------------------------------------ touch */
+#touch {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: none;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 18px 18px;
+  pointer-events: none;
+}
+
+#touch.show { display: flex; }
+
+#touch .pad { display: flex; gap: 10px; pointer-events: auto; }
+
+#touch button {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 1px solid rgba(216, 180, 106, 0.4);
+  background: rgba(8, 12, 18, 0.55);
+  color: rgba(240, 230, 207, 0.9);
+  font: 600 11px Georgia, serif;
+  letter-spacing: 0.08em;
+  backdrop-filter: blur(4px);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#touch button:active, #touch button.press {
+  background: rgba(216, 180, 106, 0.3);
+  transform: scale(0.97);
+}
+
+#touch .pad.actions { gap: 8px; }
+#touch .pad.actions button { width: 66px; height: 54px; border-radius: 16px; }
+
+@media (max-aspect-ratio: 4/3) {
+  #touch button { width: 54px; height: 54px; }
+  #touch .pad.actions button { width: 58px; height: 48px; }
+}

@@ -1,0 +1,939 @@
+{
+  "frames": {
+    "swordsman-idle-00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-01": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-02": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-03": {
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-04": {
+      "frame": {
+        "x": 1536,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-05": {
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-06": {
+      "frame": {
+        "x": 2304,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-07": {
+      "frame": {
+        "x": 2688,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-08": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-09": {
+      "frame": {
+        "x": 384,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-10": {
+      "frame": {
+        "x": 768,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-11": {
+      "frame": {
+        "x": 1152,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-12": {
+      "frame": {
+        "x": 1536,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-13": {
+      "frame": {
+        "x": 1920,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-14": {
+      "frame": {
+        "x": 2304,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-15": {
+      "frame": {
+        "x": 2688,
+        "y": 256,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-16": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-17": {
+      "frame": {
+        "x": 384,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-18": {
+      "frame": {
+        "x": 768,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-19": {
+      "frame": {
+        "x": 1152,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-20": {
+      "frame": {
+        "x": 1536,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-21": {
+      "frame": {
+        "x": 1920,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-22": {
+      "frame": {
+        "x": 2304,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-23": {
+      "frame": {
+        "x": 2688,
+        "y": 512,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-24": {
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-25": {
+      "frame": {
+        "x": 384,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-26": {
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-27": {
+      "frame": {
+        "x": 1152,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-28": {
+      "frame": {
+        "x": 1536,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-29": {
+      "frame": {
+        "x": 1920,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-30": {
+      "frame": {
+        "x": 2304,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-31": {
+      "frame": {
+        "x": 2688,
+        "y": 768,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-32": {
+      "frame": {
+        "x": 0,
+        "y": 1024,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-33": {
+      "frame": {
+        "x": 384,
+        "y": 1024,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    },
+    "swordsman-idle-34": {
+      "frame": {
+        "x": 768,
+        "y": 1024,
+        "w": 384,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.4375,
+        "y": 0.9219
+      },
+      "duration": 111
+    }
+  },
+  "animations": {
+    "swordsman-idle": [
+      "swordsman-idle-00",
+      "swordsman-idle-01",
+      "swordsman-idle-02",
+      "swordsman-idle-03",
+      "swordsman-idle-04",
+      "swordsman-idle-05",
+      "swordsman-idle-06",
+      "swordsman-idle-07",
+      "swordsman-idle-08",
+      "swordsman-idle-09",
+      "swordsman-idle-10",
+      "swordsman-idle-11",
+      "swordsman-idle-12",
+      "swordsman-idle-13",
+      "swordsman-idle-14",
+      "swordsman-idle-15",
+      "swordsman-idle-16",
+      "swordsman-idle-17",
+      "swordsman-idle-18",
+      "swordsman-idle-19",
+      "swordsman-idle-20",
+      "swordsman-idle-21",
+      "swordsman-idle-22",
+      "swordsman-idle-23",
+      "swordsman-idle-24",
+      "swordsman-idle-25",
+      "swordsman-idle-26",
+      "swordsman-idle-27",
+      "swordsman-idle-28",
+      "swordsman-idle-29",
+      "swordsman-idle-30",
+      "swordsman-idle-31",
+      "swordsman-idle-32",
+      "swordsman-idle-33",
+      "swordsman-idle-34"
+    ]
+  },
+  "meta": {
+    "app": "https://spritecanvas.com",
+    "image": "swordsman-idle.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3072,
+      "h": 1280
+    },
+    "scale": "1",
+    "cell": {
+      "w": 384,
+      "h": 256
+    },
+    "fps": 9,
+    "loop": true,
+    "pivot_px": [
+      168,
+      236
+    ],
+    "license": "CC0-1.0"
+  }
+}

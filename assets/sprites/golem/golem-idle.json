@@ -1,0 +1,575 @@
+{
+  "frames": {
+    "golem-idle-00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-01": {
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-02": {
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-03": {
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-04": {
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-05": {
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-06": {
+      "frame": {
+        "x": 1728,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-07": {
+      "frame": {
+        "x": 2016,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-08": {
+      "frame": {
+        "x": 0,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-09": {
+      "frame": {
+        "x": 288,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-10": {
+      "frame": {
+        "x": 576,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-11": {
+      "frame": {
+        "x": 864,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-12": {
+      "frame": {
+        "x": 1152,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-13": {
+      "frame": {
+        "x": 1440,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-14": {
+      "frame": {
+        "x": 1728,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-15": {
+      "frame": {
+        "x": 2016,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-16": {
+      "frame": {
+        "x": 0,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-17": {
+      "frame": {
+        "x": 288,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-18": {
+      "frame": {
+        "x": 576,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-19": {
+      "frame": {
+        "x": 864,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    },
+    "golem-idle-20": {
+      "frame": {
+        "x": 1152,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 200
+    }
+  },
+  "animations": {
+    "golem-idle": [
+      "golem-idle-00",
+      "golem-idle-01",
+      "golem-idle-02",
+      "golem-idle-03",
+      "golem-idle-04",
+      "golem-idle-05",
+      "golem-idle-06",
+      "golem-idle-07",
+      "golem-idle-08",
+      "golem-idle-09",
+      "golem-idle-10",
+      "golem-idle-11",
+      "golem-idle-12",
+      "golem-idle-13",
+      "golem-idle-14",
+      "golem-idle-15",
+      "golem-idle-16",
+      "golem-idle-17",
+      "golem-idle-18",
+      "golem-idle-19",
+      "golem-idle-20"
+    ]
+  },
+  "meta": {
+    "app": "https://spritecanvas.com",
+    "image": "golem-idle.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2304,
+      "h": 903
+    },
+    "scale": "1",
+    "cell": {
+      "w": 288,
+      "h": 301
+    },
+    "fps": 5,
+    "loop": true,
+    "pivot_px": [
+      149,
+      271
+    ],
+    "license": "CC0-1.0"
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "frames": {
+    "golem-walk-00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-01": {
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-02": {
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-03": {
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-04": {
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-05": {
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-06": {
+      "frame": {
+        "x": 1728,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-07": {
+      "frame": {
+        "x": 2016,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-08": {
+      "frame": {
+        "x": 0,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-09": {
+      "frame": {
+        "x": 288,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-10": {
+      "frame": {
+        "x": 576,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-11": {
+      "frame": {
+        "x": 864,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-12": {
+      "frame": {
+        "x": 1152,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-13": {
+      "frame": {
+        "x": 1440,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-14": {
+      "frame": {
+        "x": 1728,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-15": {
+      "frame": {
+        "x": 2016,
+        "y": 301,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-16": {
+      "frame": {
+        "x": 0,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-17": {
+      "frame": {
+        "x": 288,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-18": {
+      "frame": {
+        "x": 576,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    },
+    "golem-walk-19": {
+      "frame": {
+        "x": 864,
+        "y": 602,
+        "w": 288,
+        "h": 301
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 301
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 301
+      },
+      "pivot": {
+        "x": 0.5174,
+        "y": 0.9003
+      },
+      "duration": 100
+    }
+  },
+  "animations": {
+    "golem-walk": [
+      "golem-walk-00",
+      "golem-walk-01",
+      "golem-walk-02",
+      "golem-walk-03",
+      "golem-walk-04",
+      "golem-walk-05",
+      "golem-walk-06",
+      "golem-walk-07",
+      "golem-walk-08",
+      "golem-walk-09",
+      "golem-walk-10",
+      "golem-walk-11",
+      "golem-walk-12",
+      "golem-walk-13",
+      "golem-walk-14",
+      "golem-walk-15",
+      "golem-walk-16",
+      "golem-walk-17",
+      "golem-walk-18",
+      "golem-walk-19"
+    ]
+  },
+  "meta": {
+    "app": "https://spritecanvas.com",
+    "image": "golem-walk.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2304,
+      "h": 903
+    },
+    "scale": "1",
+    "cell": {
+      "w": 288,
+      "h": 301
+    },
+    "fps": 10,
+    "loop": true,
+    "pivot_px": [
+      149,
+      271
+    ],
+    "license": "CC0-1.0"
+  }
+}
